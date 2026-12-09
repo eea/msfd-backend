@@ -1,6 +1,12 @@
 # Changelog
 
 
+## [6.1.6-3](https://github.com/eea/msfd-backend/releases/tag/6.1.6-3) - 2026-12-09T14:15:15Z
+
+### Internal
+
+- chore: add release_docker.yml - [Laszlo Cseh -  [`d136672`](https://github.com/eea/msfd-backend/commit/d1366724f64efac027a8302adb856a7e1d56126a)]
+
 ## [6.1.6-2](https://github.com/eea/msfd-backend/releases/tag/6.1.6-2) - 2026-11-12T00:46:07Z
 
 ### Plone
