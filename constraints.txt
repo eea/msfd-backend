@@ -42,7 +42,7 @@ eea.progress.workflow==3.3
 eea.api.visualizationutils @ git+https://github.com/eea/eea.api.visualizationutils.git@master
 
 # WISE packages
-wise.msfd==12.0
+wise.msfd @ git+https://github.com/eea/wise.msfd.git@master
 
 # Collective packages - updated versions for Plone 6
 collective.exportimport==1.15
