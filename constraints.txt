@@ -39,7 +39,7 @@ eea.plotly==2.5
 eea.coremetadata==6.5
 eea.volto.policy==14.3
 eea.progress.workflow==3.3
-eea.api.visualizationutils==1.4
+eea.api.visualizationutils @ git+https://github.com/eea/eea.api.visualizationutils.git@master
 
 # WISE packages
 wise.msfd==12.0
