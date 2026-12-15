@@ -1,6 +1,27 @@
 # Changelog
 
 
+## [6.1.6-6](https://github.com/eea/msfd-backend/releases/tag/6.1.6-6) - 2026-12-15T14:51:03Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.6-2 ~ 6.1.6-3 
+
+##### eeacms/plone-backend:[6.1.6-3](https://github.com/eea/plone-backend/releases/tag/6.1.6-3)
+###### Internal
+
+- ci(jenkins): build, test and push plone-backend image to Docker Hub from Jenkins
+
+On master push eeacms/plone-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 - [`627f99c`](https://github.com/eea/plone-backend/commit/627f99c9670813c5c7da9e77f9cd34de414d2a02)]
+
+### Internal
+
+- ci(jenkins): build, test and push msfd-backend image to Docker Hub from Jenkins
+
+On master push eeacms/msfd-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 -  [`042340b`](https://github.com/eea/msfd-backend/commit/042340bc17697d5fca3646223918b2bb83db253b)]
+
 ## [6.1.6-3](https://github.com/eea/msfd-backend/releases/tag/6.1.6-3) - 2026-12-09T14:15:15Z
 
 ### Internal
