@@ -34,7 +34,7 @@
 # plone.api - managed by Plone 6 constraints
 
 # EEA packages with versions
-eea.api.dataconnector==13.0
+eea.api.dataconnector==14.0
 eea.plotly==2.5
 eea.coremetadata==6.5
 eea.volto.policy==14.3
