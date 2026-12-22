@@ -47,6 +47,9 @@ pipeline {
               '''
               // Fails the stage (and skips the push below) if tests fail
               sh '''./test/run.sh ${IMAGE_NAME}:${TAG}'''
+              // TEMPORARY (branch arm64-wkhtmltopdf only, drop before merging): build arm64 too,
+              // without pushing, to check the Dockerfile on both architectures
+              sh '''docker buildx build --builder ${TAG} --platform linux/arm64 .'''
               if (pushTag) {
                 // Same builder: amd64 comes from its cache, so the pushed amd64 image is
                 // the tested one; only arm64 is built here. One multi-arch tag.
