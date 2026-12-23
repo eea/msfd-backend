@@ -1,6 +1,70 @@
 # Changelog
 
 
+## [6.1.7-6](https://github.com/eea/msfd-backend/releases/tag/6.1.7-6) - 2026-12-23T20:12:57Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.7-3 ~ 6.1.7-5 
+
+##### eeacms/plone-backend:[6.1.7-5](https://github.com/eea/plone-backend/releases/tag/6.1.7-5)
+###### Dependency updates
+
+###### [eea.api.controlpanel](https://github.com/eea/eea.api.controlpanel/releases): 1.4 ~ 1.5
+
+* Fix: Replace ``pkg_resources`` with ``importlib.metadata`` in ``@system``
+ endpoint for Python 3.13 / setuptools compatibility.
+ [avoinea]
+* Change: Bump ``betterleaks-action`` to ``v0.3.0``.
+ [avoinea]
+
+###### [eea.kitkat](https://github.com/eea/eea.kitkat/releases): 8.5 ~ 9.0
+
+* Breaking: Remove legacy captcha browser views and REST API endpoints and add
+ upgrade step to clean up legacy captcha registry records.
+ [jladage, avoinea]
+
+###### [eea.volto.policy](https://github.com/eea/eea.volto.policy/releases): 14.3 ~ 14.4
+
+* Bug fix: working copies of folderish content get a complete "Initial
+ version". Reverting a working copy to it no longer empties it and no longer
+ makes Apply fail with "Unauthorized" - refs #311249
+ [dobri1408]
+##### eeacms/plone-backend:[6.1.7-4](https://github.com/eea/plone-backend/releases/tag/6.1.7-4)
+###### Internal
+
+- ci(betterleaks): use the shared EEA action and add a weekly history audit - [valentinab25 - [`a936721`](https://github.com/eea/plone-backend/commit/a9367219cf93758c8e87a1cc483427b1724c104f)]
+
+### Dependency updates
+
+##### [eea.api.dataconnector](https://github.com/eea/eea.api.dataconnector/releases): 14.0 ~ 15.0
+
+* Breaking: Move Flourish visualization browser views and FTI to ``eea.website.policy``.
+  [jladage, avoinea]
+
+##### [eea.volto.policy](https://github.com/eea/eea.volto.policy/releases): 14.3 ~ 14.4
+
+* Bug fix: working copies of folderish content get a complete "Initial
+  version". Reverting a working copy to it no longer empties it and no longer
+  makes Apply fail with "Unauthorized" - refs #311249
+  [dobri1408]
+
+### Internal
+
+- chore: build and push amd64+arm64 images from Jenkins on one agent
+
+One docker agent for the whole job, no Rancher 1 upgrade stage, and the
+devel image (when DEVEL_IMAGE is set) pushed multi-arch as :latest.
+
+The GitHub Actions arm64 image workflow is removed: Jenkins builds both architectures. - [valentinab25 -  [`b82a642`](https://github.com/eea/msfd-backend/commit/b82a6424493cb6d0f7a8acf473e481e29455d6af)]
+- ci(betterleaks): use the shared EEA action and add a weekly history audit - [valentinab25 -  [`c6febcb`](https://github.com/eea/msfd-backend/commit/c6febcb3fc47a089f6ebf34dd6801706e892a927)]
+- fix(docker): use wkhtmltopdf 0.12.6.1-3 (bookworm) for amd64 and arm64
+
+0.12.5 has no arm64 build, so the image could not be built for arm64.
+0.12.6.1-3 has bookworm packages for both architectures and links the
+system libssl3, so the libssl1.1 install from archive.debian.org is
+dropped. - [valentinab25 -  [`8d6c950`](https://github.com/eea/msfd-backend/commit/8d6c950fb00fea48836aa9e62dd56a825b58f950)]
+
 ## [6.1.7-5](https://github.com/eea/msfd-backend/releases/tag/6.1.7-5) - 2026-12-18T01:01:31Z
 
 ### Dependency updates
