@@ -37,7 +37,7 @@
 eea.api.dataconnector==14.0
 eea.plotly==2.5
 eea.coremetadata==6.5
-eea.volto.policy==14.3
+eea.volto.policy==14.4
 eea.progress.workflow==3.3
 eea.api.visualizationutils @ git+https://github.com/eea/eea.api.visualizationutils.git@master
 
