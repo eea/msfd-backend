@@ -1,4 +1,4 @@
-FROM eeacms/plone-backend:6.1.7-4
+FROM eeacms/plone-backend:6.1.7-5
 
 ENV GRAYLOG_FACILITY=wise-plone
 ENV SECURITY_POLICY_IMPLEMENTATION=C 
